@@ -30,16 +30,34 @@ void gcd_triple() {
     (void)g;
 }
 
+void factorial_sum() {
+    int acc = 0;
+    int fact = 1;
+    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
+    (void)acc;
+}
+
+void count_spaces() {
+    std::string text = "a b  c   d";
+    int spaces = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == ' ') spaces += 1;
+    }
+    (void)spaces;
+}
+
 extern "C" int radiant_signal();
-extern "C" void brisk_cove();
-extern "C" void amber_willow();
+extern "C" void cobalt_fjord();
+extern "C" void noble_ember();
 
 int main() {
     shift_right();
     digit_count();
     arithmetic_sum();
     gcd_triple();
-    brisk_cove();
-    amber_willow();
+    factorial_sum();
+    count_spaces();
+    cobalt_fjord();
+    noble_ember();
     return radiant_signal();
 }
